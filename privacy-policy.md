@@ -57,6 +57,16 @@ permission first, and you can withdraw it at any time in the headset's settings.
 
 Meta handles both under its own [Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
+## Deleting your data
+We do not hold any of your data, so there is nothing for us to delete on our side. Everything the
+app stores is on your headset, and you control it:
+- delete individual voice notes in the dream journal;
+- uninstall the app to delete all of its data (journal, voice notes, settings and progress);
+- withdraw the microphone, camera or room-layout permission at any time in the headset's settings.
+
+For data Meta holds about your account, use Meta's own privacy tools or contact Meta. If you have
+any question or request about your data, email us (see "Contact").
+
 ## Children
 The app does not collect any personal information from anyone, including children.
 
@@ -64,4 +74,5 @@ The app does not collect any personal information from anyone, including childre
 If this policy changes, the updated version will be posted at this address with a new date.
 
 ## Contact
-For questions about this policy, contact: **socjagudo@gmail.com**
+For questions about this policy, data requests or to report a security problem, contact:
+**socjagudo@gmail.com**
