@@ -55,6 +55,10 @@ Las copias que guardaste en otro sitio no se borran. Tienes que borrarlas tú.
 
 Si instalas la app desde Google Play, Google gestiona la descarga según su propia política de privacidad. Google puede mostrarnos estadísticas generales, como el número de instalaciones, e informes técnicos de fallos. Esos informes no incluyen tu diario ni tus grabaciones.
 
+## El enlace a la app de VR
+
+La pantalla Plan tiene un enlace a MetalD en la tienda de Meta. Si lo tocas, tu navegador abre la página y se aplica la política de privacidad de Meta. El enlace no incluye nada sobre ti ni sobre tu diario.
+
 ## Si nos escribes
 
 Si nos envías un correo, recibimos tu dirección y lo que escribas. Los usamos solo para responderte, y los borramos si lo pides.

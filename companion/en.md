@@ -55,6 +55,10 @@ Copies you saved elsewhere aren’t deleted. You need to delete those yourself.
 
 If you install the app from Google Play, Google handles the download under its own privacy policy. Google may show us general statistics, such as the number of installs, and technical reports of crashes. These reports don’t include your journal or your recordings.
 
+## The link to the VR app
+
+The Plan screen has a link to MetalD on Meta’s store. If you tap it, your browser opens the page and Meta’s privacy policy applies. The link carries nothing about you or your journal.
+
 ## If you write to us
 
 If you send us an email, we receive your address and what you write. We use them only to answer you, and we delete them if you ask.
